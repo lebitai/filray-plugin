@@ -1,0 +1,17 @@
+{
+  "name": "filray",
+  "version": "1.0.0",
+  "description": "Connect ChatGPT to your Filray bilingual meeting transcripts, traceable summaries, cross-meeting hybrid search, and custom glossaries via OAuth 2.1 Remote MCP.",
+  "author": {
+    "name": "Lebit, LLC",
+    "email": "help@filray.com",
+    "url": "https://filray.com"
+  },
+  "homepage": "https://filray.com",
+  "supportUrl": "https://app.filray.com/support",
+  "privacyPolicyUrl": "https://app.filray.com/privacy",
+  "termsOfServiceUrl": "https://app.filray.com/terms",
+  "icon": "./assets/icon-256.png",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

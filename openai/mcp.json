@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "filray": {
+      "type": "http",
+      "url": "https://app.filray.com/mcp"
+    }
+  }
+}

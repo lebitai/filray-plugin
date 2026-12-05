@@ -1,0 +1,28 @@
+{
+  "name": "lebitai-filray",
+  "owner": {
+    "name": "Lebit, LLC",
+    "email": "help@filray.com",
+    "url": "https://filray.com"
+  },
+  "metadata": {
+    "description": "Official Filray plugin marketplace operated by Lebit, LLC.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "filray",
+      "source": "./",
+      "description": "Connect your Filray bilingual meeting transcripts, traceable summaries, hybrid search, and custom glossaries via OAuth 2.1 Remote MCP.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Lebit, LLC",
+        "email": "help@filray.com",
+        "url": "https://filray.com"
+      },
+      "homepage": "https://filray.com",
+      "repository": "https://github.com/lebitai/filray-plugin",
+      "license": "MIT"
+    }
+  ]
+}
