@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "filray": {
+      "type": "http",
+      "url": "https://app.filray.com/mcp",
+      "oauth": {
+        "scopes": "meetings:read transcripts:search"
+      }
+    }
+  }
+}
