@@ -9,6 +9,17 @@
     "url": "https://filray.com"
   },
   "homepage": "https://app.filray.com/integrations/help",
+  "repository": "https://github.com/lebitai/filray-plugin",
+  "keywords": [
+    "meetings",
+    "transcripts",
+    "bilingual",
+    "summaries",
+    "action-items"
+  ],
+  "documentationUrl": "https://app.filray.com/integrations/help",
+  "supportUrl": "https://app.filray.com/support",
+  "termsOfServiceUrl": "https://app.filray.com/terms",
   "license": "Apache-2.0",
   "privacyPolicyUrl": "https://app.filray.com/privacy"
 }
