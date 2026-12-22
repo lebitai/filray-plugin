@@ -2,6 +2,14 @@
 
 Ask Claude to review your synced Filray meetings. You can open a cited transcript segment to check the speaker, original wording and translation.
 
+## Participant notice and consent
+
+Before capturing audio, the person using Filray must tell everyone aloud or in the meeting chat and get their consent. Filray does not join as a visible bot or notify participants for you. If you use automatic capture on join, get consent in advance or turn off auto-start before joining.
+
+You can say or post “I’d like to use Filray to capture audio, transcribe and translate this meeting, and share the transcript with Claude for notes. Does everyone agree?” Check with late arrivals before capturing their contributions.
+
+The plugin reads saved meetings only. Before using a Filray tool, each skill asks you to confirm that everyone in the requested meetings was informed before capture and agreed to transcription and sharing with Claude. If you are unsure, check with the organizer. Leave out any meeting where you cannot confirm consent. This check is part of the skills. When using the connector directly, verify consent yourself before requesting data.
+
 ## Connect your account
 
 You need a Filray account with meetings synced to the cloud. Open the plugin's Connectors tab, connect Filray and sign in. In Claude Code, open `/mcp` to authenticate the Filray server. Approve meeting reading and transcript search only. Choose the past 7 days, the past 30 days or all eligible meetings. See the [setup guide](https://app.filray.com/integrations/help) for help connecting.

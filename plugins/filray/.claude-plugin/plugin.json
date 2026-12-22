@@ -1,8 +1,8 @@
 {
   "name": "filray",
   "displayName": "Filray",
-  "version": "1.1.0",
-  "description": "Review bilingual Filray meetings, trace decisions across calls and check commitments against timestamped transcripts.",
+  "version": "1.1.1",
+  "description": "Review saved bilingual transcripts with citations. Before recording, you must announce it aloud or in meeting chat and get everyone's consent. Skills ask for confirmation before reading.",
   "author": {
     "name": "Lebit, LLC",
     "email": "help@filray.com",
